@@ -1,0 +1,57 @@
+{
+  "kind": "collectionType",
+  "collectionName": "number_ranges",
+  "info": {
+    "singularName": "number-range",
+    "pluralName": "number-ranges",
+    "displayName": "number-range"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "type": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "vakif",
+        "fatura",
+        "depozit"
+      ]
+    },
+    "startNumber": {
+      "type": "integer",
+      "required": true
+    },
+    "endNumber": {
+      "type": "integer",
+      "required": true
+    },
+    "currentNumber": {
+      "type": "integer"
+    },
+    "statusrange": {
+      "type": "enumeration",
+      "default": "active",
+      "enum": [
+        "active",
+        "completed",
+        "cancelled"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "excelFile": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

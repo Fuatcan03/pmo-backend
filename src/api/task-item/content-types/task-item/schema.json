@@ -1,0 +1,67 @@
+{
+  "kind": "collectionType",
+  "collectionName": "task_items",
+  "info": {
+    "singularName": "task-item",
+    "pluralName": "task-items",
+    "displayName": "task-item"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "statustodo": {
+      "type": "enumeration",
+      "required": true,
+      "default": "pending",
+      "enum": [
+        "pending",
+        "in_progress",
+        "completed",
+        "cancelled"
+      ]
+    },
+    "priority": {
+      "type": "enumeration",
+      "default": "medium",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "dueDate": {
+      "type": "datetime"
+    },
+    "completedAt": {
+      "type": "datetime"
+    },
+    "progress": {
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "max": 100
+    },
+    "category": {
+      "type": "string"
+    },
+    "attachments": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

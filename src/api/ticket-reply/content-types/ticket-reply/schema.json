@@ -1,0 +1,54 @@
+{
+  "kind": "collectionType",
+  "collectionName": "ticket_replies",
+  "info": {
+    "singularName": "ticket-reply",
+    "pluralName": "ticket-replies",
+    "displayName": "ticket-reply"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "ticket": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::support-ticket.support-ticket"
+    },
+    "content": {
+      "type": "richtext",
+      "required": true
+    },
+    "isInternal": {
+      "type": "boolean",
+      "default": false
+    },
+    "attachments": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "responseType": {
+      "type": "enumeration",
+      "default": "comment",
+      "enum": [
+        "comment",
+        "status_change",
+        "assignment",
+        "resolution"
+      ]
+    },
+    "to": {
+      "type": "email"
+    },
+    "cc": {
+      "type": "string"
+    }
+  }
+}
